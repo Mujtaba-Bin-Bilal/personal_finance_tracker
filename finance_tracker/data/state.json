@@ -1,0 +1,19 @@
+{
+  "month": "2026-02",
+  "income": 14770,
+  "budgets": {
+    "amazon pay later": 1210,
+    "cornflakes_peanut_butter_oats": 1270,
+    "rent": 4500,
+    "mess": 2000
+  },
+  "expenses": [
+    {
+      "date": "2026-02-01",
+      "category": "amazon pay later",
+      "amount": 0,
+      "description": ""
+    }
+  ],
+  "debts": {}
+}
